@@ -14,7 +14,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.4.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 34 live 5-module trade packs, and 40 flagship city permit overlays across 19 states (`@ohqs/schema` & `ohqs-schema`). |
+| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.5.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 40 live 5-module trade packs, and 47 flagship city permit overlays across 26 states (`@ohqs/schema` & `ohqs-schema`). |
 | [ohqs-validate-action](https://github.com/instabids/ohqs-validate-action) | `v1.0.0` (`@v1`) | MIT & CC BY 4.0 | Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI. |
 | [ohqs-print-templates](https://github.com/instabids/ohqs-print-templates) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs. |
 
@@ -22,8 +22,8 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.4.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 34 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 40 published city overlays across 19 states, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
-| [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.0` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.5.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 40 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 47 published city overlays across 26 states, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
+| [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.1` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
 
 ## Pure-Math Calculator Libraries, SDKs & Embeds
 
