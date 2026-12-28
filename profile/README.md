@@ -6,7 +6,7 @@ Homeowners anywhere in the US can post a job; once you send it, InstaBids finds 
 
 This organization hosts the open standards, pure-math residential sizing libraries, public-record open datasets, AI agent skills, and MIT framework starters maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 19 live interactive sandboxes + searchable directory — 20 live GitHub Pages sites total)
+- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 20 live interactive sandboxes + searchable directory — 21 live GitHub Pages sites total)
 
 ---
 
@@ -20,7 +20,8 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [ohqs-blind-bid-studio](https://github.com/instabids/ohqs-blind-bid-studio) | `v1.1.0` | MIT & CC BY 4.0 | Offline-first, zero-cookie client-side Blind-Bid & RFP Comparison Studio for all 47 OHQS v1 forms and 45/45 live 5-module packs comparing anonymous `Bidder A / B / C` proposals with automatic scope-mismatch flags and PDF/JSON/CSV exports. |
 | [ohqs-bilingual-scope-wizard](https://github.com/instabids/ohqs-bilingual-scope-wizard) | `v1.1.0` | MIT & CC BY 4.0 | Zero-dependency, zero-cookie client-side English/Spanish (`EN`/`ES`) Homeowner Scope & Permit Readiness Wizard powered by all 47 OHQS v1.7.0 bilingual forms and 57 flagship `.gov` city overlays across 35 states + DC with PDF, Markdown, and JSON exports. |
 | [ohqs-validator-studio](https://github.com/instabids/ohqs-validator-studio) | `v1.1.0` | MIT & CC BY 4.0 | Zero-dependency, zero-cookie client-side OHQS `v1.7.0` Schema Validator & Linter Studio for all 47 forms, 45 live 5-module packs, and 57 flagship `.gov` city overlays across 35 states + DC with RFC 0001 branching probes, JSON reports, and `ohqs-validate-action@v1` CI workflow generation. |
-| [ohqs-embed-playground](https://github.com/instabids/ohqs-embed-playground) | `v1.1.0` | MIT | Interactive zero-cookie embed & shadcn/ui CLI snippet generator for 221+ live sizing calculators across HTML (`w.js`), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (`credit="off"` default). |
+| [ohqs-scope-diff-studio](https://github.com/instabids/ohqs-scope-diff-studio) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency, zero-cookie client-side 3-Bid Line-Item Scope Diff & Permit Completeness Studio built on OHQS `v1.7.0` (`47` trade packs, `45` 5-module packs, `57` `.gov` overlays across `35` states + DC) comparing anonymous `Bid A / B / C` scopes with Markdown/JSON/PDF exports. |
+| [ohqs-embed-playground](https://github.com/instabids/ohqs-embed-playground) | `v1.2.0` | MIT | Interactive zero-cookie embed & shadcn/ui CLI snippet generator for all `301` live embeds (`225` calculators + `76` reference widgets) across HTML (`w.js`), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (`credit="off"` default). |
 
 ## Open Data & AI Agent Ecosystem
 
@@ -73,7 +74,8 @@ This organization hosts the open standards, pure-math residential sizing librari
 - **Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45/45 5-module packs · Bidder A/B/C):** [instabids.github.io/ohqs-blind-bid-studio](https://instabids.github.io/ohqs-blind-bid-studio/)
 - **Bilingual EN/ES Scope & Permit Readiness Wizard (47 forms · 57 `.gov` overlays · 35 states + DC):** [instabids.github.io/ohqs-bilingual-scope-wizard](https://instabids.github.io/ohqs-bilingual-scope-wizard/)
 - **OHQS v1.7.0 Schema Validator & Linter Studio (149 bundled records · RFC 0001 probe · CI YAML):** [instabids.github.io/ohqs-validator-studio](https://instabids.github.io/ohqs-validator-studio/)
-- **OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
+- **OHQS 3-Bid Scope Diff & Permit Completeness Studio (47 trade packs · 45 5-module packs · 57 `.gov` overlays · Bid A/B/C):** [instabids.github.io/ohqs-scope-diff-studio](https://instabids.github.io/ohqs-scope-diff-studio/)
+- **OHQS Embed & shadcn/ui Snippet Playground (301 live embeds: 225 calculators + 76 reference widgets · 11 registry items):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
 - **U.S. Municipal Home Permit Rules Atlas (57 overlays · 35 states + DC · CSV/JSON/MD export):** [instabids.github.io/us-home-permit-rules-atlas](https://instabids.github.io/us-home-permit-rules-atlas/)
 - **OHQS AI Coding Rules & Prompt Pack (7 IDE/agent targets):** [instabids.github.io/ohqs-ai-coding-rules](https://instabids.github.io/ohqs-ai-coding-rules/)
 - **Pure-Math TypeScript/ESM Calculator Playground (36 calculators):** [instabids.github.io/home-project-calculators-js](https://instabids.github.io/home-project-calculators-js/)
@@ -118,7 +120,7 @@ Validate OHQS v1 scope exports in GitHub Actions:
 ## Canonical Endpoints on `instabids.ai`
 
 - **AI & Agent Overview (`llms.txt`) & Live Atom Feed:** [instabids.ai/llms.txt](https://instabids.ai/llms.txt) · [`feed.xml`](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
-- **Web Calculator Directory & JSON Index (221 calculators · 11 category sub-hubs):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
+- **Web Calculator Directory & JSON Index (225 calculators · 11 category sub-hubs · 76 reference widgets = 301 live embeds):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
 - **Live shadcn/ui Registry (11 CLI-installable items):** [`instabids.ai/us/r/registry.json`](https://instabids.ai/us/r/registry.json) (`npx shadcn@latest add https://instabids.ai/us/r/concrete-calculator.json`)
 - **Scope Checklists Hub & Coverage Matrix:** [instabids.ai/us/scope-checklists](https://instabids.ai/us/scope-checklists) · [`coverage`](https://instabids.ai/us/scope-checklists/coverage)
 - **Interactive Scope & Change-Order Builders:** [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) · [Contractor Written Scope & Change-Order Builder](https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder)
