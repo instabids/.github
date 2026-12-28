@@ -6,7 +6,7 @@ Homeowners anywhere in the US can post a job; once you send it, InstaBids finds 
 
 This organization hosts the open standards, pure-math residential sizing libraries, public-record open datasets, AI agent skills, and MIT framework starters maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 22 live interactive sandboxes + searchable directory — 23 live GitHub Pages sites total)
+- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 23 live interactive sandboxes + searchable directory — 24 live GitHub Pages sites total)
 
 ---
 
@@ -32,6 +32,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.8.0` | CC BY 4.0 | U.S. residential home-project open datasets: 50 OHQS v1 scope packs, 48 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 57 published city overlays across 35 states + DC, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
 | [us-home-permit-rules-atlas](https://github.com/instabids/us-home-permit-rules-atlas) | `v1.2.0` | MIT & CC BY 4.0 | Interactive U.S. Municipal Home Permit Rules Atlas exploring all 57 published flagship `.gov` overlays across 35 states + DC / 43 cities with 1-click CSV, JSON, and Markdown table exports. |
 | [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.5` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+| [ohqs-openapi-catalog](https://github.com/instabids/ohqs-openapi-catalog) | `v1.0.0` | MIT | Validated OpenAPI 3.1.0 specification (YAML & JSON), zero-key AI agent tool snippets (OpenAI Agents, Claude MCP, LangChain, CrewAI, `ai-plugin.json`), and static interactive explorer for 10 public read-only `GET` endpoints on `instabids.ai`. |
 | [ohqs-ai-coding-rules](https://github.com/instabids/ohqs-ai-coding-rules) | `v1.0.1` | MIT | Universal drop-in AI coding-agent rules & prompt pack for Cursor, Claude Code, Windsurf, GitHub Copilot, Cline, Codex (`AGENTS.md`), and v0/Bolt/Lovable (`credit="off"` default). |
 
 ## Pure-Math Calculator Libraries, SDKs & Embeds
@@ -50,6 +51,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [home-project-calculators-rb](https://github.com/instabids/home-project-calculators-rb) | `v1.0.0` (Ruby 3.2+) | MIT | Zero-dependency Ruby 3.2+ gem (`home_project_calculators`) of 36 pure-math residential sizing calculators and OHQS `v1.6.0` offline bilingual form, 5-module pack & `.gov` overlay validators for Rails, Sinatra & Shopify apps. |
 | [home_project_calculators_dart](https://github.com/instabids/home_project_calculators_dart) | `v1.0.0` (Dart 3 / Flutter) | MIT | Zero-dependency Dart 3 / Flutter library (`home_project_calculators`) of 36 pure-math residential sizing calculators and OHQS `v1.6.0` offline validators for Flutter iOS, Android, Desktop & Web apps. |
 | [home-project-calculators-kt](https://github.com/instabids/home-project-calculators-kt) | `v1.0.0` (Kotlin 2.1 / Android / JVM) | MIT | Zero-dependency Kotlin 2.1 library (`ai.instabids:home-project-calculators-kt`) of 36 pure-math residential sizing calculators and OHQS `v1.7.0` offline data classes & validators for Android, Ktor & JVM apps. |
+| [home-project-calculators-cpp](https://github.com/instabids/home-project-calculators-cpp) | `v1.0.0` (C++20 Single-Header) | MIT | Zero-dependency C++20 single-header library (`include/instabids/home_project_calculators.hpp`) of 36 pure-math residential sizing calculators and OHQS `v1.8.0` offline validators with CMake `FetchContent` and GCC/Clang CI. |
 | [ohqs-react](https://github.com/instabids/ohqs-react) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless React 18/19 hooks & components (`useOhqsForm`, `useHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
 | [ohqs-vue](https://github.com/instabids/ohqs-vue) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless Vue 3 composables & components (`useOhqsForm`, `useHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
 | [ohqs-svelte](https://github.com/instabids/ohqs-svelte) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless Svelte 5 runes helpers & components (`createOhqsForm`, `createHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
@@ -82,6 +84,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 - **OHQS Home Electrification, HVAC & Water Heater Upgrade Planner (BTU/tonnage, FHR, 240V amps · OHQS v1.8.0):** [instabids.github.io/ohqs-home-energy-upgrade-planner](https://instabids.github.io/ohqs-home-energy-upgrade-planner/)
 - **OHQS Embed & shadcn/ui Snippet Playground (301 live embeds: 225 calculators + 76 reference widgets · 11 registry items):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
 - **U.S. Municipal Home Permit Rules Atlas (57 overlays · 35 states + DC · CSV/JSON/MD export):** [instabids.github.io/us-home-permit-rules-atlas](https://instabids.github.io/us-home-permit-rules-atlas/)
+- **OHQS OpenAPI 3.1.0 & AI Agent Action Catalog (10 read-only GET endpoints · 5 agent SDK snippets):** [instabids.github.io/ohqs-openapi-catalog](https://instabids.github.io/ohqs-openapi-catalog/)
 - **OHQS AI Coding Rules & Prompt Pack (7 IDE/agent targets):** [instabids.github.io/ohqs-ai-coding-rules](https://instabids.github.io/ohqs-ai-coding-rules/)
 - **Pure-Math TypeScript/ESM Calculator Playground (36 calculators):** [instabids.github.io/home-project-calculators-js](https://instabids.github.io/home-project-calculators-js/)
 - **Headless React 18/19 Hooks & Components Playground:** [instabids.github.io/ohqs-react](https://instabids.github.io/ohqs-react/)
