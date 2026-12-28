@@ -6,7 +6,7 @@ Homeowners anywhere in the US can post a job; once you send it, InstaBids finds 
 
 This organization hosts the open standards, pure-math residential sizing libraries, public-record open datasets, AI agent skills, and MIT framework starters maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
-- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 16 live interactive sandboxes + searchable directory — 17 live GitHub Pages sites total)
+- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 17 live interactive sandboxes + searchable directory — 18 live GitHub Pages sites total)
 
 ---
 
@@ -17,6 +17,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.5.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 40 live 5-module trade packs, and 47 flagship city permit overlays across 26 states (`@ohqs/schema` & `ohqs-schema`). |
 | [ohqs-validate-action](https://github.com/instabids/ohqs-validate-action) | `v1.0.0` (`@v1`) | MIT & CC BY 4.0 | Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI. |
 | [ohqs-print-templates](https://github.com/instabids/ohqs-print-templates) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs. |
+| [ohqs-blind-bid-studio](https://github.com/instabids/ohqs-blind-bid-studio) | `v1.0.0` | MIT & CC BY 4.0 | Offline-first, zero-cookie client-side Blind-Bid & RFP Comparison Studio for all 47 OHQS v1 forms and 40 live 5-module packs comparing anonymous `Bidder A / B / C` proposals with automatic scope-mismatch flags and PDF/JSON/CSV exports. |
 | [ohqs-embed-playground](https://github.com/instabids/ohqs-embed-playground) | `v1.1.0` | MIT | Interactive zero-cookie embed & shadcn/ui CLI snippet generator for 221+ live sizing calculators across HTML (`w.js`), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (`credit="off"` default). |
 
 ## Open Data & AI Agent Ecosystem
@@ -40,6 +41,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [home-project-calculators-rs](https://github.com/instabids/home-project-calculators-rs) | `v1.0.0` (Cargo) | MIT | Zero-dependency `#![forbid(unsafe_code)]` Rust crate of 36 pure-math residential sizing calculators and OHQS `v1.5.0` offline structs & validators. |
 | [home-project-calculators-php](https://github.com/instabids/home-project-calculators-php) | `v1.0.0` (PHP 8.2+) | MIT | Zero-dependency PHP 8.2+ PSR-4 library (`InstaBids\HomeCalculators`) of 36 pure-math residential sizing calculators and OHQS `v1.5.0` offline validators for WordPress & Laravel. |
 | [home-project-calculators-dotnet](https://github.com/instabids/home-project-calculators-dotnet) | `v1.0.0` (.NET 8 / C#) | MIT | Zero-dependency C# / .NET 8 library (`InstaBids.HomeCalculators`) of 36 pure-math residential sizing calculators and OHQS `v1.5.0` offline records & validators for ASP.NET Core, Blazor & Azure. |
+| [home-project-calculators-jvm](https://github.com/instabids/home-project-calculators-jvm) | `v1.0.0` (Java 21 / JVM) | MIT | Zero-dependency Java 21 / JVM library (`ai.instabids:home-project-calculators`) of 36 pure-math residential sizing calculators and OHQS `v1.5.0` offline records & validators for Spring Boot, Android & enterprise JVM. |
 | [ohqs-react](https://github.com/instabids/ohqs-react) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless React 18/19 hooks & components (`useOhqsForm`, `useHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
 | [ohqs-vue](https://github.com/instabids/ohqs-vue) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless Vue 3 composables & components (`useOhqsForm`, `useHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
 | [ohqs-svelte](https://github.com/instabids/ohqs-svelte) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless Svelte 5 runes helpers & components (`createOhqsForm`, `createHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
@@ -64,6 +66,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 ## Live Interactive GitHub Pages Sandboxes
 
 - **OHQS v1 Interactive Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
+- **Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 40 5-module packs · Bidder A/B/C):** [instabids.github.io/ohqs-blind-bid-studio](https://instabids.github.io/ohqs-blind-bid-studio/)
 - **OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
 - **U.S. Municipal Home Permit Rules Atlas (47 overlays · 26 states · CSV/JSON/MD export):** [instabids.github.io/us-home-permit-rules-atlas](https://instabids.github.io/us-home-permit-rules-atlas/)
 - **OHQS AI Coding Rules & Prompt Pack (7 IDE/agent targets):** [instabids.github.io/ohqs-ai-coding-rules](https://instabids.github.io/ohqs-ai-coding-rules/)
