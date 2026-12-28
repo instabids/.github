@@ -14,7 +14,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.2.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 16 live 5-module trade packs, and 22 flagship city permit overlays (`@ohqs/schema` & `ohqs-schema`). |
+| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.3.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 22 live 5-module trade packs, and 28 flagship city permit overlays (`@ohqs/schema` & `ohqs-schema`). |
 | [ohqs-validate-action](https://github.com/instabids/ohqs-validate-action) | `v1.0.0` (`@v1`) | MIT & CC BY 4.0 | Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI. |
 | [ohqs-print-templates](https://github.com/instabids/ohqs-print-templates) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs. |
 
@@ -22,8 +22,8 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.2.1` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 16 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 22 published city overlays, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
-| [agent-skills](https://github.com/instabids/agent-skills) | `v1.1.0` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.3.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 22 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 28 published city overlays, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
+| [agent-skills](https://github.com/instabids/agent-skills) | `v1.2.0` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
 
 ## Pure-Math Calculator Libraries, SDKs & Embeds
 
@@ -97,12 +97,13 @@ Validate OHQS v1 scope exports in GitHub Actions:
 
 ## Canonical Endpoints on `instabids.ai`
 
-- **AI & Agent Overview (`llms.txt`):** [instabids.ai/llms.txt](https://instabids.ai/llms.txt)
-- **Web Calculator Directory & JSON Index:** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
-- **Interactive Bid-Sheet Builder:** [instabids.ai/us/scope-checklists/contractor-bid-sheet-builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder)
-- **U.S. Building Permit Reference Hub:** [instabids.ai/us/building-permits](https://instabids.ai/us/building-permits)
-- **Property Managers Hub:** [instabids.ai/us/property-managers](https://instabids.ai/us/property-managers)
-- **Open Research & Datasets:** [instabids.ai/us/research/state-of-us-home-projects-2027](https://instabids.ai/us/research/state-of-us-home-projects-2027)
+- **AI & Agent Overview (`llms.txt`) & Live Atom Feed:** [instabids.ai/llms.txt](https://instabids.ai/llms.txt) · [`feed.xml`](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
+- **Web Calculator Directory & JSON Index (213 calculators · 11 category sub-hubs):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
+- **Scope Checklists Hub & Coverage Matrix:** [instabids.ai/us/scope-checklists](https://instabids.ai/us/scope-checklists) · [`coverage`](https://instabids.ai/us/scope-checklists/coverage)
+- **Interactive Scope & Change-Order Builders:** [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) · [Contractor Written Scope & Change-Order Builder](https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder)
+- **HOA & Civic Recovery Kits:** [HOA Three-Bid RFP & Scope Comparison Kit](https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit) · [Disaster Recovery Bid & Permit Checklist](https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist)
+- **U.S. Building Permit Reference Hub & Property Managers Hub:** [instabids.ai/us/building-permits](https://instabids.ai/us/building-permits) · [instabids.ai/us/property-managers](https://instabids.ai/us/property-managers)
+- **Open Research & Datasets:** [2027 U.S. Home Projects Study](https://instabids.ai/us/research/state-of-us-home-projects-2027) · [2027 U.S. Home Permit Complexity & Code-Cliff Index](https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index)
 
 ## Open-Source & Product Boundaries
 
