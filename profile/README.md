@@ -6,6 +6,8 @@ Homeowners anywhere in the US can post a job; once you send it, InstaBids finds 
 
 This organization hosts the open standards, pure-math residential sizing libraries, public-record open datasets, AI agent skills, and MIT framework starters maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
+- **Canonical GitHub Pages Hub:** [instabids.github.io](https://instabids.github.io/) (all 13 live interactive sandboxes + searchable directory)
+
 ---
 
 ## Open Standards & Validation
