@@ -1,0 +1,101 @@
+# InstaBids Open Source
+
+> InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick.
+
+Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.
+
+This organization hosts the open standards, pure-math residential sizing libraries, public-record open datasets, AI agent skills, and MIT framework starters maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
+
+---
+
+## Open Standards & Validation
+
+| Repository | Release | License | Description |
+| --- | --- | --- | --- |
+| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.1.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, and 47 bilingual residential scope packs (`@ohqs/schema` & `ohqs-schema`). |
+| [ohqs-validate-action](https://github.com/instabids/ohqs-validate-action) | `v1.0.0` (`@v1`) | MIT & CC BY 4.0 | Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI. |
+| [ohqs-print-templates](https://github.com/instabids/ohqs-print-templates) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs. |
+
+## Open Data & AI Agent Ecosystem
+
+| Repository | Release | License | Description |
+| --- | --- | --- | --- |
+| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.1.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 12 published city overlays, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
+| [agent-skills](https://github.com/instabids/agent-skills) | `v1.1.0` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+
+## Pure-Math Calculator Libraries, SDKs & Embeds
+
+| Repository | Package / Release | License | Description |
+| --- | --- | --- | --- |
+| [home-calculators](https://github.com/instabids/home-calculators) | `@instabids/home-calculators@1.1.0` (npm) | MIT | Open-source SDK and zero-cookie embeddable widgets for U.S. home-project sizing calculators and OHQS bid-sheet embeds. |
+| [home-project-calculators-js](https://github.com/instabids/home-project-calculators-js) | `v1.0.0` | MIT | Zero-dependency TypeScript/JavaScript (`ESM + CJS + .d.ts`) pure-math library of 36 residential trade geometry, sizing, and material-quantity calculators. |
+| [home-project-calculators-py](https://github.com/instabids/home-project-calculators-py) | `v1.0.0` | MIT | Zero-dependency Python 3.10+ pure-math library and CLI of 36 residential trade geometry, sizing, and material-quantity calculators. |
+| [ohqs-web-components](https://github.com/instabids/ohqs-web-components) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency Custom Elements v1 (`<instabids-calc-embed>` and `<ohqs-bid-sheet-embed>`) for Squarespace, Wix, Webflow, Shopify, and plain HTML. |
+| [wordpress-home-calculators](https://github.com/instabids/wordpress-home-calculators) | `v1.0.0` | GPL-2.0-or-later | WordPress Gutenberg block and shortcode plugin for keyless, cookie-free sandboxed home-project calculators. |
+
+## MIT Framework Starters & Civic Kits
+
+| Repository | Stack | Description |
+| --- | --- | --- |
+| [contractor-starter-nextjs](https://github.com/instabids/contractor-starter-nextjs) | Next.js + Tailwind CSS | Residential contractor starter with keyless sizing calculators (`credit="off"` default) and 47 bilingual OHQS v1 scope forms. |
+| [contractor-starter-vite](https://github.com/instabids/contractor-starter-vite) | Vite + React + TypeScript | Instant browser-remix starter for Bolt.new, Lovable, and StackBlitz with sizing calculators and OHQS v1 scope sheets. |
+| [contractor-starter-astro](https://github.com/instabids/contractor-starter-astro) | Astro 5 | Static-first contractor starter theme with zero-cookie calculator embeds and bilingual OHQS v1 scope forms. |
+| [contractor-starter-sveltekit](https://github.com/instabids/contractor-starter-sveltekit) | SvelteKit 2 + Svelte 5 | Static-export SvelteKit contractor starter with `<CalculatorEmbed>` (`credit="off"` default) and 47 bilingual OHQS v1 scope forms. |
+| [hoa-3bid-portal-starter](https://github.com/instabids/hoa-3bid-portal-starter) | Next.js + Tailwind CSS | Standardized 3-bid RFP portal starter for HOA boards and property managers using OHQS v1 scope sheets and blind comparisons. |
+| [realtor-inspector-starter-nextjs](https://github.com/instabids/realtor-inspector-starter-nextjs) | Next.js + Tailwind CSS | Inspection-to-scope portal for real estate teams and home inspectors with OHQS v1 forms and `.gov` permit-lookup links. |
+| [disaster-recovery-homeowner-kit](https://github.com/instabids/disaster-recovery-homeowner-kit) | Astro 5 (Static) | Zero-paywall civic post-storm bid-sheet and municipal `.gov` permit-lookup kit built on OHQS v1. |
+
+---
+
+## Live Interactive GitHub Pages Sandboxes
+
+- **OHQS v1 Interactive Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
+- **Pure-Math TypeScript/ESM Calculator Playground (36 calculators):** [instabids.github.io/home-project-calculators-js](https://instabids.github.io/home-project-calculators-js/)
+- **Printable Bid-Sheet & HOA Scope Studio:** [instabids.github.io/ohqs-print-templates](https://instabids.github.io/ohqs-print-templates/)
+- **Framework-Agnostic Web Components Demo:** [instabids.github.io/ohqs-web-components](https://instabids.github.io/ohqs-web-components/)
+- **Vite + React Contractor Starter Demo:** [instabids.github.io/contractor-starter-vite](https://instabids.github.io/contractor-starter-vite/)
+- **Astro 5 Contractor Starter Demo:** [instabids.github.io/contractor-starter-astro](https://instabids.github.io/contractor-starter-astro/)
+- **SvelteKit 2 Contractor Starter Demo:** [instabids.github.io/contractor-starter-sveltekit](https://instabids.github.io/contractor-starter-sveltekit/)
+- **HOA 3-Bid RFP Portal Demo:** [instabids.github.io/hoa-3bid-portal-starter](https://instabids.github.io/hoa-3bid-portal-starter/)
+- **Disaster Recovery Homeowner Kit Demo:** [instabids.github.io/disaster-recovery-homeowner-kit](https://instabids.github.io/disaster-recovery-homeowner-kit/)
+
+---
+
+## Quick Usage
+
+Install the npm embed SDK:
+
+```bash
+npm install @instabids/home-calculators
+```
+
+Install Agent Skills via `skills.sh`:
+
+```bash
+npx skills add instabids/agent-skills
+```
+
+Validate OHQS v1 scope exports in GitHub Actions:
+
+```yaml
+- uses: instabids/ohqs-validate-action@v1
+  with:
+    path: ./scopes/roof-replacement.json
+```
+
+---
+
+## Canonical Endpoints on `instabids.ai`
+
+- **AI & Agent Overview (`llms.txt`):** [instabids.ai/llms.txt](https://instabids.ai/llms.txt)
+- **Web Calculator Directory & JSON Index:** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
+- **Interactive Bid-Sheet Builder:** [instabids.ai/us/scope-checklists/contractor-bid-sheet-builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder)
+- **U.S. Building Permit Reference Hub:** [instabids.ai/us/building-permits](https://instabids.ai/us/building-permits)
+- **Property Managers Hub:** [instabids.ai/us/property-managers](https://instabids.ai/us/property-managers)
+- **Open Research & Datasets:** [instabids.ai/us/research/state-of-us-home-projects-2027](https://instabids.ai/us/research/state-of-us-home-projects-2027)
+
+## Open-Source & Product Boundaries
+
+- **Pure physical geometry & structured scope only:** Every open calculator and schema computes physical dimensions, engineering sizing, material quantities, and structured scope fields — never invented dollar prices or cost estimates.
+- **Zero telemetry & attribution off by default:** Embeds and starter templates ship with `credit="off"`, zero cookies, zero analytics, and zero required API keys.
+- **Pre-pick anonymity & open standards:** OHQS v1 separates project scope from contractor identity until a homeowner chooses a bidder, keeping all public-record references strictly informational.

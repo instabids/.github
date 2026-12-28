@@ -1,0 +1,32 @@
+name: Verify Profile
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify org profile structure and product boundaries
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          text = Path("profile/README.md").read_text(encoding="utf-8")
+          overview = (
+              "InstaBids is an AI-run marketplace for homeowners and property managers: "
+              "describe a home job once, by chat or through your own AI assistant, add photos, "
+              "and contractors bid in writing on the same scope, compared apples to apples, "
+              "with no phone calls or home visits before you pick."
+          )
+          availability = "Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it."
+          assert overview in text, "Missing canonical organization overview sentence"
+          assert availability in text, "Missing nationwide availability statement"
+          assert not re.search(r"\$\d", text), "Found unexpected dollar figure"
+          assert "https://instabids.ai/llms.txt" in text, "Missing canonical llms.txt link"
+          print("PASS: profile/README.md structure verified")
+          PY
