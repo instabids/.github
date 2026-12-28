@@ -14,19 +14,19 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.5.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 40 live 5-module trade packs, and 47 flagship city permit overlays across 26 states (`@ohqs/schema` & `ohqs-schema`). |
+| [open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) | `v1.6.0` | MIT & CC BY 4.0 | Open Home Quote Standard (OHQS) v1 — Draft 2020-12 JSON Schemas, RFC 0001, 47 bilingual residential scope packs, 45/45 live 5-module trade packs, and 53 flagship city permit overlays across 32 states (`@ohqs/schema` & `ohqs-schema`). |
 | [ohqs-validate-action](https://github.com/instabids/ohqs-validate-action) | `v1.0.0` (`@v1`) | MIT & CC BY 4.0 | Zero-dependency GitHub Action and offline CLI for validating OHQS v1 bilingual forms and bid-sheet JSON exports in CI. |
 | [ohqs-print-templates](https://github.com/instabids/ohqs-print-templates) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency printable HTML/Print-CSS and Markdown sheets for homeowner 3-bid comparison, contractor scope & change orders, inspector defect-to-scope briefs, and HOA RFPs. |
-| [ohqs-blind-bid-studio](https://github.com/instabids/ohqs-blind-bid-studio) | `v1.0.0` | MIT & CC BY 4.0 | Offline-first, zero-cookie client-side Blind-Bid & RFP Comparison Studio for all 47 OHQS v1 forms and 40 live 5-module packs comparing anonymous `Bidder A / B / C` proposals with automatic scope-mismatch flags and PDF/JSON/CSV exports. |
+| [ohqs-blind-bid-studio](https://github.com/instabids/ohqs-blind-bid-studio) | `v1.1.0` | MIT & CC BY 4.0 | Offline-first, zero-cookie client-side Blind-Bid & RFP Comparison Studio for all 47 OHQS v1 forms and 45/45 live 5-module packs comparing anonymous `Bidder A / B / C` proposals with automatic scope-mismatch flags and PDF/JSON/CSV exports. |
 | [ohqs-embed-playground](https://github.com/instabids/ohqs-embed-playground) | `v1.1.0` | MIT | Interactive zero-cookie embed & shadcn/ui CLI snippet generator for 221+ live sizing calculators across HTML (`w.js`), shadcn CLI, React, Vue 3, Svelte 5, and Web Components (`credit="off"` default). |
 
 ## Open Data & AI Agent Ecosystem
 
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
-| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.5.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 40 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 47 published city overlays across 26 states, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
-| [us-home-permit-rules-atlas](https://github.com/instabids/us-home-permit-rules-atlas) | `v1.0.0` | MIT & CC BY 4.0 | Interactive U.S. Municipal Home Permit Rules Atlas exploring all 47 published flagship `.gov` overlays across 26 states / 33 cities with 1-click CSV, JSON, and Markdown table exports. |
-| [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.2` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+| [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.6.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 45/45 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 53 published city overlays across 32 states, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
+| [us-home-permit-rules-atlas](https://github.com/instabids/us-home-permit-rules-atlas) | `v1.1.0` | MIT & CC BY 4.0 | Interactive U.S. Municipal Home Permit Rules Atlas exploring all 53 published flagship `.gov` overlays across 32 states / 39 cities with 1-click CSV, JSON, and Markdown table exports. |
+| [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.3` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
 | [ohqs-ai-coding-rules](https://github.com/instabids/ohqs-ai-coding-rules) | `v1.0.1` | MIT | Universal drop-in AI coding-agent rules & prompt pack for Cursor, Claude Code, Windsurf, GitHub Copilot, Cline, Codex (`AGENTS.md`), and v0/Bolt/Lovable (`credit="off"` default). |
 
 ## Pure-Math Calculator Libraries, SDKs & Embeds
@@ -66,9 +66,9 @@ This organization hosts the open standards, pure-math residential sizing librari
 ## Live Interactive GitHub Pages Sandboxes
 
 - **OHQS v1 Interactive Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
-- **Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 40 5-module packs · Bidder A/B/C):** [instabids.github.io/ohqs-blind-bid-studio](https://instabids.github.io/ohqs-blind-bid-studio/)
+- **Offline-First Blind-Bid & RFP Comparison Studio (47 forms · 45/45 5-module packs · Bidder A/B/C):** [instabids.github.io/ohqs-blind-bid-studio](https://instabids.github.io/ohqs-blind-bid-studio/)
 - **OHQS Embed & shadcn/ui Snippet Playground (221+ calculators · 11 registry items):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
-- **U.S. Municipal Home Permit Rules Atlas (47 overlays · 26 states · CSV/JSON/MD export):** [instabids.github.io/us-home-permit-rules-atlas](https://instabids.github.io/us-home-permit-rules-atlas/)
+- **U.S. Municipal Home Permit Rules Atlas (53 overlays · 32 states · CSV/JSON/MD export):** [instabids.github.io/us-home-permit-rules-atlas](https://instabids.github.io/us-home-permit-rules-atlas/)
 - **OHQS AI Coding Rules & Prompt Pack (7 IDE/agent targets):** [instabids.github.io/ohqs-ai-coding-rules](https://instabids.github.io/ohqs-ai-coding-rules/)
 - **Pure-Math TypeScript/ESM Calculator Playground (36 calculators):** [instabids.github.io/home-project-calculators-js](https://instabids.github.io/home-project-calculators-js/)
 - **Headless React 18/19 Hooks & Components Playground:** [instabids.github.io/ohqs-react](https://instabids.github.io/ohqs-react/)
