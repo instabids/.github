@@ -23,7 +23,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | Repository | Release | License | Description |
 | --- | --- | --- | --- |
 | [open-home-datasets](https://github.com/instabids/open-home-datasets) | `v1.4.0` | CC BY 4.0 | U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 34 live 5-module trade packs, 372 dated `.gov` references, 46-jurisdiction Census building permits, 40 published city overlays across 19 states, DuckDB/SQLite/Python query pack, `CITATION.cff`, Frictionless `datapackage.json`, and OpenAPI 3.0.3 catalog spec. |
-| [agent-skills](https://github.com/instabids/agent-skills) | `v1.2.1` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
+| [agent-skills](https://github.com/instabids/agent-skills) | `v1.3.0` | MIT | Pure-utility, zero-telemetry Agent Skills (`skills.sh`), Context7 manifest, and Cursor rules for home-project sizing calculators, OHQS bilingual forms, and U.S. open data. |
 
 ## Pure-Math Calculator Libraries, SDKs & Embeds
 
@@ -98,7 +98,8 @@ Validate OHQS v1 scope exports in GitHub Actions:
 ## Canonical Endpoints on `instabids.ai`
 
 - **AI & Agent Overview (`llms.txt`) & Live Atom Feed:** [instabids.ai/llms.txt](https://instabids.ai/llms.txt) · [`feed.xml`](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
-- **Web Calculator Directory & JSON Index (213 calculators · 11 category sub-hubs):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
+- **Web Calculator Directory & JSON Index (217 calculators · 11 category sub-hubs):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
+- **Live shadcn/ui Registry (11 CLI-installable items):** [`instabids.ai/us/r/registry.json`](https://instabids.ai/us/r/registry.json) (`npx shadcn@latest add https://instabids.ai/us/r/concrete-calculator.json`)
 - **Scope Checklists Hub & Coverage Matrix:** [instabids.ai/us/scope-checklists](https://instabids.ai/us/scope-checklists) · [`coverage`](https://instabids.ai/us/scope-checklists/coverage)
 - **Interactive Scope & Change-Order Builders:** [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) · [Contractor Written Scope & Change-Order Builder](https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder)
 - **HOA & Civic Recovery Kits:** [HOA Three-Bid RFP & Scope Comparison Kit](https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit) · [Disaster Recovery Bid & Permit Checklist](https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist)
