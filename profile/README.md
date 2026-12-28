@@ -30,6 +30,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [home-calculators](https://github.com/instabids/home-calculators) | `@instabids/home-calculators@1.1.0` (npm) | MIT | Open-source SDK and zero-cookie embeddable widgets for U.S. home-project sizing calculators and OHQS bid-sheet embeds. |
 | [home-project-calculators-js](https://github.com/instabids/home-project-calculators-js) | `v1.0.0` | MIT | Zero-dependency TypeScript/JavaScript (`ESM + CJS + .d.ts`) pure-math library of 36 residential trade geometry, sizing, and material-quantity calculators. |
 | [home-project-calculators-py](https://github.com/instabids/home-project-calculators-py) | `v1.0.0` | MIT | Zero-dependency Python 3.10+ pure-math library and CLI of 36 residential trade geometry, sizing, and material-quantity calculators. |
+| [ohqs-react](https://github.com/instabids/ohqs-react) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency headless React 18/19 hooks & components (`useOhqsForm`, `useHomeCalculator`, `<OhqsScopeBuilder>`, `<InstabidsCalculatorEmbed>`) wrapping 47 OHQS v1 forms and 36 pure-math calculators. |
 | [ohqs-web-components](https://github.com/instabids/ohqs-web-components) | `v1.0.0` | MIT & CC BY 4.0 | Zero-dependency Custom Elements v1 (`<instabids-calc-embed>` and `<ohqs-bid-sheet-embed>`) for Squarespace, Wix, Webflow, Shopify, and plain HTML. |
 | [wordpress-home-calculators](https://github.com/instabids/wordpress-home-calculators) | `v1.0.0` | GPL-2.0-or-later | WordPress Gutenberg block and shortcode plugin for keyless, cookie-free sandboxed home-project calculators. |
 
@@ -41,6 +42,7 @@ This organization hosts the open standards, pure-math residential sizing librari
 | [contractor-starter-vite](https://github.com/instabids/contractor-starter-vite) | Vite + React + TypeScript | Instant browser-remix starter for Bolt.new, Lovable, and StackBlitz with sizing calculators and OHQS v1 scope sheets. |
 | [contractor-starter-astro](https://github.com/instabids/contractor-starter-astro) | Astro 5 | Static-first contractor starter theme with zero-cookie calculator embeds and bilingual OHQS v1 scope forms. |
 | [contractor-starter-sveltekit](https://github.com/instabids/contractor-starter-sveltekit) | SvelteKit 2 + Svelte 5 | Static-export SvelteKit contractor starter with `<CalculatorEmbed>` (`credit="off"` default) and 47 bilingual OHQS v1 scope forms. |
+| [contractor-starter-nuxt](https://github.com/instabids/contractor-starter-nuxt) | Nuxt 3 + Vue 3 | Static-generated Nuxt 3 + Vue 3 contractor starter with `<CalculatorEmbed>` (`credit="off"` default) and 47 bilingual OHQS v1 scope forms. |
 | [hoa-3bid-portal-starter](https://github.com/instabids/hoa-3bid-portal-starter) | Next.js + Tailwind CSS | Standardized 3-bid RFP portal starter for HOA boards and property managers using OHQS v1 scope sheets and blind comparisons. |
 | [realtor-inspector-starter-nextjs](https://github.com/instabids/realtor-inspector-starter-nextjs) | Next.js + Tailwind CSS | Inspection-to-scope portal for real estate teams and home inspectors with OHQS v1 forms and `.gov` permit-lookup links. |
 | [disaster-recovery-homeowner-kit](https://github.com/instabids/disaster-recovery-homeowner-kit) | Astro 5 (Static) | Zero-paywall civic post-storm bid-sheet and municipal `.gov` permit-lookup kit built on OHQS v1. |
@@ -51,11 +53,13 @@ This organization hosts the open standards, pure-math residential sizing librari
 
 - **OHQS v1 Interactive Explorer:** [instabids.github.io/open-home-quote-standard](https://instabids.github.io/open-home-quote-standard/)
 - **Pure-Math TypeScript/ESM Calculator Playground (36 calculators):** [instabids.github.io/home-project-calculators-js](https://instabids.github.io/home-project-calculators-js/)
+- **Headless React 18/19 Hooks & Components Playground:** [instabids.github.io/ohqs-react](https://instabids.github.io/ohqs-react/)
 - **Printable Bid-Sheet & HOA Scope Studio:** [instabids.github.io/ohqs-print-templates](https://instabids.github.io/ohqs-print-templates/)
 - **Framework-Agnostic Web Components Demo:** [instabids.github.io/ohqs-web-components](https://instabids.github.io/ohqs-web-components/)
 - **Vite + React Contractor Starter Demo:** [instabids.github.io/contractor-starter-vite](https://instabids.github.io/contractor-starter-vite/)
 - **Astro 5 Contractor Starter Demo:** [instabids.github.io/contractor-starter-astro](https://instabids.github.io/contractor-starter-astro/)
 - **SvelteKit 2 Contractor Starter Demo:** [instabids.github.io/contractor-starter-sveltekit](https://instabids.github.io/contractor-starter-sveltekit/)
+- **Nuxt 3 + Vue 3 Contractor Starter Demo:** [instabids.github.io/contractor-starter-nuxt](https://instabids.github.io/contractor-starter-nuxt/)
 - **HOA 3-Bid RFP Portal Demo:** [instabids.github.io/hoa-3bid-portal-starter](https://instabids.github.io/hoa-3bid-portal-starter/)
 - **Disaster Recovery Homeowner Kit Demo:** [instabids.github.io/disaster-recovery-homeowner-kit](https://instabids.github.io/disaster-recovery-homeowner-kit/)
 
