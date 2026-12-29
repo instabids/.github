@@ -159,7 +159,8 @@ Validate OHQS v1 scope exports in GitHub Actions:
 
 ## Canonical Endpoints on `instabids.ai`
 
-- **AI & Agent Overview (`llms.txt`) & Live Atom Feed:** [instabids.ai/llms.txt](https://instabids.ai/llms.txt) · [`feed.xml`](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
+- **AI & Agent Overview (`llms.txt`), Open Data Index & Live Atom Feed:** [instabids.ai/llms.txt](https://instabids.ai/llms.txt) · [`data-index.json`](https://instabids.ai/us/data-index.json) (20 JSON + 20 CSV + 19 MCP + 7 embed endpoints) · [`feed.xml`](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
+- **Developer Docs, Hosted MCP Server & oEmbed 1.0 Endpoint:** [instabids.ai/developers](https://instabids.ai/developers) · `https://instabids.ai/api/agent/public-mcp` · `https://instabids.ai/us/oembed`
 - **Web Calculator Directory & JSON Index (229 calculators · 11 category sub-hubs · 76 reference widgets = 305 live embeds):** [instabids.ai/us/calculators](https://instabids.ai/us/calculators) · [`index.json`](https://instabids.ai/us/calculators/index.json)
 - **Live shadcn/ui Registry (11 CLI-installable items):** [`instabids.ai/us/r/registry.json`](https://instabids.ai/us/r/registry.json) (`npx shadcn@latest add https://instabids.ai/us/r/concrete-calculator.json`)
 - **Scope Checklists Hub & Coverage Matrix:** [instabids.ai/us/scope-checklists](https://instabids.ai/us/scope-checklists) · [`coverage`](https://instabids.ai/us/scope-checklists/coverage)
